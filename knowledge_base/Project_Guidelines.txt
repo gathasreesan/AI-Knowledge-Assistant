@@ -1,0 +1,32 @@
+All projects must have a designated project manager.
+Project progress must be updated every Friday.
+Developers must use Git for version control.
+All code must be reviewed before deployment.
+Project documentation must be maintained regularly.
+Project deadlines must be approved by the project manager.
+Every project must begin with a requirement analysis.
+Project objectives and deliverables must be clearly defined.
+The project manager is responsible for assigning tasks.
+Teams follow the Agile software development methodology.
+Each sprint has a duration of two weeks.
+Daily stand-up meetings are conducted for 15 minutes.
+Team members must update their assigned tasks regularly.
+GitHub is used to store and manage source code.
+Developers must create separate branches for new features.
+Pull requests require approval from at least one reviewer.
+Software testing must be completed before production deployment.
+Unit testing is used to verify individual software components.
+Integration testing verifies communication between different modules.
+All identified bugs must be recorded in the issue tracking system.
+Critical bugs must be resolved before the software release.
+Project risks must be identified during the planning phase.
+Changes to project requirements require manager approval.
+Sensitive information must not be stored in source code.
+API keys and passwords must be stored in environment variables.
+Project backups must be maintained regularly.
+User acceptance testing must be completed before final delivery.
+Client feedback must be documented and reviewed by the project team.
+Project delays must be reported immediately to the project manager.
+A retrospective meeting is conducted at the end of every sprint.
+Final project delivery must include source code and technical documentation.
+Completed projects must undergo a final performance evaluation.

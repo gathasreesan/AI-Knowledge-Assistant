@@ -1,0 +1,34 @@
+Employees can reset their passwords through the IT portal.
+Passwords must contain at least 12 characters.
+VPN access is required for remote access to company systems.
+Employees must report suspicious emails to the IT department.
+Software installation requires approval from the IT team.
+IT support is available from 9 AM to 6 PM on weekdays.
+Employees can contact IT support at support@example.com.
+Multi-factor authentication is mandatory for company accounts.
+Passwords must not be shared with other employees.
+Company computers must have approved antivirus software installed.
+Operating systems and applications must be updated regularly.
+Employees must lock their computers when leaving their desks.
+Company data must be stored on approved storage platforms.
+Personal USB devices are prohibited on company computers.
+Employees must immediately report lost or stolen company devices.
+Internet connectivity issues should be reported to IT support.
+Restarting the computer may resolve temporary software problems.
+Employees can request new software through the IT service portal.
+Hardware replacement requires approval from the IT department.
+Company email accounts must be used for official communication.
+Phishing emails must not be opened or forwarded to other employees.
+Employees must avoid clicking suspicious links and attachments.
+Company Wi-Fi requires authorized employee credentials.
+Guest Wi-Fi is available for visitors.
+Important company files are backed up daily.
+Deleted files may be recovered from backups within 30 days.
+Employees must not install unauthorized browser extensions.
+Access to confidential documents requires appropriate permissions.
+User accounts are disabled when employees leave the company.
+Cybersecurity awareness training is conducted every six months.
+Printer problems should be reported through the IT service portal.
+Employees experiencing VPN connection problems should contact IT support.
+Unauthorized access attempts must be reported immediately.
+The IT department manages company hardware and software resources.
